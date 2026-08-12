@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest a scoped improvement to the public application
+title: "feat: "
+body:
+  - type: markdown
+    attributes:
+      value: "Pathfinder is maintained for research and educational, non-commercial exploration of real academic-planning problems. Do not propose uploading private student data or bypassing the read-only/consent boundary."
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: "What academic-planning or reproducibility problem would this solve?"
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and scope
+      description: "Describe a source, synthetic example, or testable acceptance condition. Do not include personal data."
+      required: true

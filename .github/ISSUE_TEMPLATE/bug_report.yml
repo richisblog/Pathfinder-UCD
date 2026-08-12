@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a reproducible problem without sharing private data
+title: "bug: "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include API keys, chat transcripts, student records, browser profiles, HAR files, or private database exports. This project is research/educational software, not official university advising."
+  - type: input
+    id: version
+    attributes:
+      label: Release or commit
+      description: "Which Pathfinder release or commit shows the problem?"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: "OS, Go/Node/pnpm version, and whether the issue uses private data or the browser bridge."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: "Use synthetic values. Do not attach runtime databases or chat exports."
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: "I removed API keys, personal records, chat/session data, browser credentials, and private database contents."
+          required: true

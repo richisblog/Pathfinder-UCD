@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation and setup
+    url: https://github.com/richisblog/Pathfinder-UCD/tree/main/docs
+    about: Read the documentation hub before opening a usage question.
+  - name: Security and privacy report
+    url: https://github.com/richisblog/Pathfinder-UCD/security/advisories/new
+    about: Report credentials, personal data, or exploitable behavior privately.
